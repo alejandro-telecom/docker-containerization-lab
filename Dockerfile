@@ -17,3 +17,4 @@ COPY --chmod=644 index.js ./
 EXPOSE 3000
 
 CMD ["index.js"]
+USER 65532
